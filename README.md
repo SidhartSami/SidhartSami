@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+I’m a Computer Science student based in Pakistan, interested in data science and machine learning.
+
+I focus on solving practical, real-world problems through code and data-driven approaches.
+
+When an idea is worth exploring, I prefer to build it rather than just think about it.
+
+
 <!--
 **SidhartSami/SidhartSami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
