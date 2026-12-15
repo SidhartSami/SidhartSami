@@ -1,23 +1,25 @@
-## Hi there 👋
+# Sidhart Sami
 
-I’m a Computer Science student based in Pakistan, interested in data science and machine learning.
+**AI Researcher · Computer Vision & Machine Learning · AI Engineering**
 
-I focus on solving practical, real-world problems through code and data-driven approaches.
+I’m a final-year Computer Science student at FAST-NUCES in Karachi (Class of 2027). I build and evaluate machine-learning systems for 3D images, with a particular interest in what models can learn from limited annotations and how well they transfer to new datasets.
 
-When an idea is worth exploring, I prefer to build it rather than just think about it.
+## Research
 
+- **Cross-modality tumour localisation** · First-author preprint, under review. I led the design, implementation, and experiments for an MRI-trained classifier that guides a reinforcement-learning agent to localise liver tumours in CT without paired MRI–CT training scans. [Preprint](https://arxiv.org/abs/2610.31253) · [Code](https://github.com/SidhartSami/cross-modality-weak-supervision)
+- **Weakly supervised 3D prostate MRI segmentation** · Ongoing final-year project, in collaboration with Dr. Shaheer Ullah Saeed at Queen Mary University of London. I’m comparing a slice-supervised reinforcement-learning pipeline with an anatomy-guided approach that uses region growing, evaluated on PI-CAI and PROMIS.
+- **Karachi PM₂.₅ forecasting** · Spatio-temporal modelling with satellite, weather, and ground observations, including a held-out-year evaluation and a discussion of sparse monitor coverage. [Code and preprint](https://github.com/SidhartSami/karachi-spatio-temporal-airq)
 
-<!--
-**SidhartSami/SidhartSami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Selected engineering projects
 
-Here are some ideas to get you started:
+- [**RapidRemedy**](https://github.com/SidhartSami/RapidRemedy) · Research prototype benchmarking retrieval, reranking, and context compression for medical literature. Not a clinical tool.
+- [**Field Shift**](https://github.com/SidhartSami/Field-Shift) · Uses Earth-observation data to compare crop rotations under historical water constraints.
+- [**Burst**](https://github.com/SidhartSami/Burst) · Open-source download accelerator and a sample of my Python systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python, PyTorch, scientific Python, 3D image processing, Git, and Linux. I care about controlled comparisons, held-out evaluation, and making experiments reproducible.
+
+**Recognition:** NASCON 2026 Three Minute Thesis Merit Award · ACM Coder’s Cup 2026 AI Hackathon runner-up · AI Seekho Builders Day 2026 winner.
+
+I’m open to contributing to ongoing AI research and to research assistant or research engineering roles from July 2027.
+
+[Portfolio](https://sidhartsami.dev) · [LinkedIn](https://www.linkedin.com/in/sidhart-sami/) · [ORCID](https://orcid.org/0009-0003-8133-1230)
